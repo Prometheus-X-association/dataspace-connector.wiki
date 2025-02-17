@@ -99,8 +99,8 @@ The contents of the config.json file are simple
 | `catalogUri` | yes  | The base URL of the [Catalogue](https://github.com/Prometheus-X-association/catalog-api) service used as infrastructure service. |
 | `contractUri` | yes  | The base URL of the [Contract](https://github.com/Prometheus-X-association/contract-manager) service used as infrastructure service.  |
 | `consentUri` | no (depending on needs of your dataspace) | The base URL of the [Consent](https://github.com/Prometheus-X-association/consent-manager) service used as infrastructure service. This should be informed only if you plan to share personal data and need consent management solutions. |
-| `credentials` | no (Will be set automatically when registering new credentials)  | [optional] Credentials used by the connector to communicate with your application. More details about credentials can be found [here](./CREDENTIALS.md). |
-| `registrationUri` | no | [optional] The endpoint that will be used by the connector to attempt to register individuals automatically when needed. More information about what this endpoint is for is exlained in the consent flows of the [User Management section](./USER_MANAGEMENT.md#consent-flows-for-user-management)               |
+| `credentials` | no (Will be set automatically when registering new credentials)  | [optional] Credentials used by the connector to communicate with your application. More details about credentials can be found [here](./Credentials.md). |
+| `registrationUri` | no | [optional] The endpoint that will be used by the connector to attempt to register individuals automatically when needed. More information about what this endpoint is for is exlained in the consent flows of the [User Management section](./User-Management.md#consent-flows-for-user-management)               |
 | `expressLimitSize` | no | [optional] Optional configuration to increase the body size of request that express can accept, by default it's set to 2mb. you can increase or decrease this value by setting this params. The value accepted are "kb", "mb" and "gb". Example: 200kb, 20mb, 2gb.                                                |
 
 > The catalogUri and contractUri should end with a "/" to work properly (ex: http://catalog.api.com/v1/ depending on the catalog you will use).
@@ -147,4 +147,4 @@ The `catalogUri` that should be specified is the one where the participant has o
 
 ---
 
-\>\> [Data Exchange](./DATA_EXCHANGE.md)
+\>\> [Data Exchange](./Data-Exchange.md)

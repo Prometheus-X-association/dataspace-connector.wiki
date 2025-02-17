@@ -45,24 +45,3 @@ cp .env.sample .env
 #For production
 cp src/config.sample.json src/config.production.json
 ```
-
-## Contributing
-
-Contributions to the Prometheus-X Dataspace Connector are welcome! If you would like to contribute, please follow these steps:
-
-1. Fork the repository on GitHub.
-2. Create a new branch for your feature or bug fix.
-3. Make the necessary code changes, adhering to the project's coding style and guidelines.
-4. Write appropriate tests to ensure code integrity.
-5. Commit your changes and push the branch to your forked repository.
-6. Submit a pull request to the main repository, describing your changes in detail.
-
-Please ensure that your contributions align with the project's coding standards, have proper test coverage, and include necessary documentation or updates to existing documentation.
-
-## License
-
-The Prometheus-X Dataspace Connector is released under the [MIT License](LICENSE). You are free to use, modify, and distribute the software as per the terms specified in the license.
-
-## Support
-
-If you encounter any issues or have questions regarding the Prometheus-X Data Space Connector, feel free to open an issue on the GitHub repository. The project maintainers and community members will be happy to assist you.

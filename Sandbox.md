@@ -174,9 +174,9 @@ Mock API services are provided for each PDC:
 
 The sandbox environment allows testing of:
 
-1. [Provider to Consumer exchange inside a project](./sandbox/provider-consumer-project.md)
-2. [Data Processing Chain Protocol Exchange inside a project](./sandbox/dpcp-project.md)
-3. [Data Processing Chain Protocol Exchange based on a consent](./sandbox/dpcp-consent.md)
+1. [Provider to Consumer exchange inside a project](./sandbox/provider-consumer-project)
+2. [Data Processing Chain Protocol Exchange inside a project](./sandbox/dpcp-project)
+3. [Data Processing Chain Protocol Exchange based on a consent](./sandbox/dpcp-consent)
 
 To run tests, ensure all services are up and running, then execute the test suite from your development environment.
 

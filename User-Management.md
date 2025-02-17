@@ -133,4 +133,4 @@ For this flow, the system is ready to automate the process of registering users 
 As a side note, while currently not supporting wallets for user identity, one of the aims for the Data Space Connector is to support the use of wallets to facilitate the management of user identity across the data space.
 
 ---
-\>\> [Personal Data Intermediary](./Personal-Data-Intermediary.md)
+\>\> [Personal Data Intermediary](./Personal-Data-Intermediary)

@@ -1,6 +1,6 @@
 # Personal Data Intermediary
 
-> For an overview on user management, please refer to [the PDI section in the User Management documentation](./User-Management.md#the-personal-data-intermediary).
+> For an overview on user management, please refer to [the PDI section in the User Management documentation](./User-Management#the-personal-data-intermediary).
 
 ## Prerequisite: registering to the PDI Consent service
 

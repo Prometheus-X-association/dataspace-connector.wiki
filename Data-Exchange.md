@@ -264,7 +264,7 @@ If everyting went right, the PDC will reply with a `200` status code response an
 1. The data provider connector receives the incoming data request and communicates with the contract service to verify the status of the contract and get the policies associated to the resources that have been contractualised in this context.
 2. The contract service verifies the authenticity and the status of the contract and returns the ODRL policies that should be verified by the connector for access control.
 3. The connector interprets the ODRL policies using the PEP (Policy Enforcement Point) located within the connector. If the policies are validated, the process continues, if not then the process ends and an error is returned to the data consumer's connector.
-4. Data is pulled from the participant application using the resource representation located in the provider's offering(s) from the contract. The connector uses the [credentials](./Credentials.md) that have been set on the [resource's representation](./Resource-Representation.md) and, if set, [the parameters set for that exchange](./Query-Parameters.md) to communicate with the participant application.
+4. Data is pulled from the participant application using the resource representation located in the provider's offering(s) from the contract. The connector uses the [credentials](./Credentials) that have been set on the [resource's representation](./Resource-Representation) and, if set, [the parameters set for that exchange](./Query-Parameters) to communicate with the participant application.
 
 The PDC makes a HTTP GET request to the participant's resource including the following headers to allow participants to contextualize data exchanges and run specific custom processes when receiving expected information.
 
@@ -279,11 +279,11 @@ curl -X GET "https://provider-connector-url.com" \
 
 > The connector expects a application/json or text/html response from that request.
 
-> Note: the credential key value pair in the headers is set dynamically *if* credentials are defined on the resource for which the connector makes the request. Check information on [credentials](./Credentials.md) for more details.
+> Note: the credential key value pair in the headers is set dynamically *if* credentials are defined on the resource for which the connector makes the request. Check information on [credentials](./Credentials) for more details.
 
 5. The provider connector POSTs the data to the Data Consumer connector along with the contract information.
 6. The consumer connector verifies policies on the contract to allow or block the provider to send the data and use the service provided by the data consumer acting as a service provider.
-7. Data is pushed using a `HTTP POST` request to the consumer participant application using the [credentials](./Credentials.md) that were set on the [service resource representation](./Resource-Representation.md).
+7. Data is pushed using a `HTTP POST` request to the consumer participant application using the [credentials](./Credentials) that were set on the [service resource representation](./Resource-Representation).
 
 The consumer PDC makes a HTTP POST request to the consumer participant's resource including the following headers and the payload containing the raw data as returned by the Data Provider's resource.
 
@@ -346,7 +346,7 @@ The API Consumption protocol is a process in which PDCs are used in a way to all
 
 From the **Data Provider**'s side, the data resource informed in the catalogue should be marked as **aimed to be an API payload**. This can be managed on your used catalogue.
 
-Similar to a regular [data representation](./Resource-Representation.md) for the resource, it is essential to inform what type of source the data is retrieved from, what endpoint the PDC should call to get the data and if protected, the [credential identifier](./Credentials.md) associated to this resource.
+Similar to a regular [data representation](./Resource-Representation) for the resource, it is essential to inform what type of source the data is retrieved from, what endpoint the PDC should call to get the data and if protected, the [credential identifier](./Credentials) associated to this resource.
 
 By configuring the data resource that way, the Data Provider enables his PDC to automatically understand that this data is to be used for an API Consumption protocol and make the necessary adjustments in the data exchange flow to retrieve the data coming back from the Service Provider's API Service.
 
@@ -360,7 +360,7 @@ Once the Provider connector receives the data, it will look into the Provider's 
 
 #### Note: Configuration for PII
 
-If the data resource is marked as including PII data, the URL defined for the endpoint to fetch the data should contain a **{userId}** that will be automatically be replaced by the PDC during the data exchange protocol by the identifier of the individual concerned by the data transaction. This is assuming that the data provider correctly configured his [user registration](./User-Management.md) through the PDC.
+If the data resource is marked as including PII data, the URL defined for the endpoint to fetch the data should contain a **{userId}** that will be automatically be replaced by the PDC during the data exchange protocol by the identifier of the individual concerned by the data transaction. This is assuming that the data provider correctly configured his [user registration](./User-Management) through the PDC.
 
 This is exactly the same process as defining a non-payload data resource.
 
@@ -397,4 +397,4 @@ The following image shows how this could happen
 > For curious readers that are wondering how it will work with the [data processing chain protocol](https://github.com/prometheus-x-association/data-processing-chain-protocol). This protocol is one of the reasons why the control plane & data plane are tied, because chaining data processings by allowing external data transfers does not allow the chains to be synced up with the actual data being transferred. In first versions of the chain protocol, it will not be possible to have external data exchanges if there is a desire to plug in additionnal services in a chain.
 
 ---
-\>\> [Resource Representation](./Resource-Representation.md)
+\>\> [Resource Representation](./Resource-Representation)

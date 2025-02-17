@@ -1,10 +1,14 @@
-- [Overview](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/OVERVIEW.md)
-- [Getting started](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/GETTING_STARTED.md)
-- [Data Exchange](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/DATA_EXCHANGE.md)
-- [Resource representation](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/RESOURCE_REPRESENTATION.md)
-- [Credentials](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/CREDENTIALS.md)
-- [User management](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/USER_MANAGEMENT.md)
-- [Query parameters](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/QUERY_PARAMS.md)
-- [Swagger](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/swagger.json)
-- [Data Processing Chain Protocol](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/DPCP.md)
-- [Sandbox Testing](https://github.com/Prometheus-X-association/dataspace-connector/wiki/docs/SANDBOX.md)
+Welcome to the Prometheus-X Dataspace Connector Wiki !
+
+In order to grasp the full scope of the PDC, we recommend you visit the pages in the following order :
+
+- Overview
+- Getting started
+- Data Exchange
+- Resource representation
+- Credentials
+- User management
+- Query parameters
+- Swagger
+- Data Processing Chain Protocol
+- Sandbox Testing

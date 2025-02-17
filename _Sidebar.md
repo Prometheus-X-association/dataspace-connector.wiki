@@ -2,7 +2,7 @@ Welcome to the Prometheus-X Dataspace Connector Wiki !
 
 In order to grasp the full scope of the PDC, we recommend you visit the pages in the following order :
 
-- Overview
+- Home
 - Getting started
 - Data Exchange
 - Resource representation

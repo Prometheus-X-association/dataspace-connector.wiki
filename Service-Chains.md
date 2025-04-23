@@ -238,7 +238,7 @@ sequenceDiagram
 
 The information your PDC will receive is as follows:
 
-```json
+```jsonc
 {
   // Arbitrary data that comes from n-1 (array / json object or string 
   // depending on what was sent by the previous participant)

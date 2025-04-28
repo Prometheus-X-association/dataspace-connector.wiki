@@ -9,6 +9,6 @@ In order to grasp the full scope of the PDC, we recommend you visit the pages in
 - [Credentials](./Credentials)
 - [User management](./User-Management)
 - [Query parameters](./Query-Parameters)
-- [Data Processing Chain Protocol](./Data-Processing-Chain-Protocol)
+- [Service Chains](./Service-Chains)
 - [Swagger](./Swagger)
 - [Sandbox Testing](./Sandbox)

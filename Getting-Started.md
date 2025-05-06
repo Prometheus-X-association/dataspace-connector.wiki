@@ -73,7 +73,18 @@ To enable editing of the config.json file, start by copying the [config.sample.j
 
 ##### File naming convention
 
-- `npm run start` → `config.production.json`
+| Environment  | Variables / Commands                                                                 |
+|--------------|----------------------------------------------------------------------------------------|
+| Development  | - `NODE_ENV=development`                                                              |
+|              | - Command: `npm run dev`                                                              |
+|              | - Env file naming: `.env` or `.env.development`                                       |
+|              | - Config file naming: `config.json` or `config.development.json`                      |
+|              | - Docker command if `.env` is missing: `docker compose --env-file .env.development up -d --build` |
+| Production  | - `NODE_ENV=production`                                                               |
+|             | - Command: `npm run build & npm run start --production`                               |
+|             | - Env file naming: `.env` or `.env.production`                                        |
+|             | - Config file naming: `config.json` or `config.production.json`                       |
+|             | - Docker command if `.env` is missing: `docker compose --env-file .env.production up -d --build` |
 
 The contents of the config.json file are simple
 

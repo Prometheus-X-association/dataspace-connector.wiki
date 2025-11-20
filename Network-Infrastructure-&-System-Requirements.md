@@ -21,7 +21,9 @@ The connector consists of the following main components:
 Before starting the installation, ensure you have:
 
 * Operating System: Linux-based server (Ubuntu 20.04+ recommended)
-* Runtime: Node.js 18+ and npm/pnpm
+* One of: 
+   * Node.js 18+ and npm/pnpm
+   * Docker & Docker compose
 * One of:
    * Database: MongoDB 5.0+ (can be self-hosted or MongoDB Atlas)
    * Docker: recommended 7.0+ (PDC image includes a mongodb instance)

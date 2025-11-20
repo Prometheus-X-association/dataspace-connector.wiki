@@ -52,14 +52,14 @@ flowchart LR
     subgraph External_Services[External Applications]
         Contract[Contract Manager]
         Consent[Consent Manager]
-        VisionAPI[Visionstrust API]
+        API[Marketplace Services]
     end
 
 %% Interactions
     PDC -->|Data Exchange| OtherPDC
     PDC -->|Contract Verification| Contract
     PDC <--> |Consent Management<br/>+ Triggers| Consent
-    PDC -->|API Communication| VisionAPI
+    PDC -->|API Communication| API
 ```
 
 # Network Flow Matrix
@@ -70,7 +70,7 @@ flowchart LR
 | PDC             | Remote PDC instance | HTTPS    | 443     | Outbound/Inbound| Data exchange                        |
 | PDC             | Contract manager    | HTTPS    | 443     | Outbound        | Contract verification                |
 | PDC             | Consent manager     | HTTPS    | 443     | Outbound/Inbound| Bidirectional consent management     |
-| PDC             | Visionstrust API    | HTTPS    | 443     | Outbound/Inbound| API communication                    |
+| PDC             | Marketplace Services    | HTTPS    | 443     | Outbound/Inbound| API communication                    |
 | Remote PDC      | PDC                 | HTTPS    | 443     | Inbound         | Data exchange                        |
 
 ## External Network Requirements

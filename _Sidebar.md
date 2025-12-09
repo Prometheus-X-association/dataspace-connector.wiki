@@ -13,7 +13,7 @@ In order to grasp the full scope of the PDC, we recommend you visit the pages in
 - [Query parameters](./Query-Parameters)
 - [MIME-Types](./MIME-Types.md)
 - [Service Chains](./Service-Chains)
-    - [Service Chain Adapter](./Service-Chains.md#service-chain-adapter)
+    - [Service Chain Adapter](./Service-Chains#service-chain-adapter)
 - [Swagger](./Swagger)
 - [Sandbox Testing](./Sandbox)
 

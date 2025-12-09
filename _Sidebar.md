@@ -11,7 +11,7 @@ In order to grasp the full scope of the PDC, we recommend you visit the pages in
 - [Credentials](./Credentials)
 - [User management](./User-Management)
 - [Query parameters](./Query-Parameters)
-- [MIME-Types](./MIME-Types.md)
+- [MIME Types](./MIME-Types)
 - [Service Chains](./Service-Chains)
     - [Service Chain Adapter](./Service-Chains#service-chain-adapter)
 - [Swagger](./Swagger)

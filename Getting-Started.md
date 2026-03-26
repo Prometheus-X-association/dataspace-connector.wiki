@@ -133,7 +133,7 @@ The Admin API of the data space connector enables for updating configuration val
 First, you need to connect to your connector:
 
 ```bash
-curl -X PUT http://your-connector-url/login\
+curl -X PUT http://your-connector-url/login \
     -H "Content-Type: application/json" \
     -d '{
             "serviceKey": "your-service-key",

@@ -129,11 +129,37 @@ As stated above, one of the ways to edit the configuration and manually edit the
 #### Option 2. Editing the configuration through API
 
 The Admin API of the data space connector enables for updating configuration values through authenticated PUT requests. This can be useful for any integration & automation of the connector's configuration.
+
+First, you need to connect to your connector:
+
+```bash
+curl -X PUT http://your-connector-url/login\
+    -H "Content-Type: application/json" \
+    -d '{
+            "serviceKey": "your-service-key",
+            "secretKey": "your-secret-key"
+        }'
+```
+
+You will get as a result a JWT token from the response:
+
+```json
+{
+  `"timestamp": "1709025673657",`
+  `"code": 200,`
+  `"content": {`
+    `"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXJ2aWNlS2V5IjoiMXRBVGlLN0UzQTFIM2Rfd0lpVVhPdExDS2tXWlpLQV9wMlgwZ3drRG1GeHBmQ0Y0STNJc2xyZG1rUERfMzhhVFRyQXpJUVVMaXhVV2NCSWxCRnlCY3lVOHN4RFJVWk1YX09UYyIsImlhdCI6MTcwOTAyNTY3MzY1NCwiZXhwIjoxNzA5MDI1NjczOTU0fQ.WI2KCtxOvnoffBgB5QSYL5ClDLblKORAcYb5SQR-Nqw",`
+    `"refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXJ2aWNlS2V5IjoiMXRBVGlLN0UzQTFIM2Rfd0lpVVhPdExDS2tXWlpLQV9wMlgwZ3drRG1GeHBmQ0Y0STNJc2xyZG1rUERfMzhhVFRyQXpJUVVMaXhVV2NCSWxCRnlCY3lVOHN4RFJVWk1YX09UYyIsImlhdCI6MTcwOTAyNTY3MzY1NiwiZXhwIjoxNzA5MDI1NjczOTU2fQ.0SR4p7cXlFwK45rky0TnI9kZhvyJJVezUYO4s9Mv03o"`
+  }
+}
+```
+
 To update the configuration using curl, run:
 
 ```bash
 curl -X PUT http://your-connector-url/private/configuration \
     -H "Content-Type: application/json" \
+    -H "Authorization: Bearer your-jwt-token" \
     -d '{
             "endpoint": "http://new-connector-domain.com",
             "serviceKey": "your-service-key",
@@ -149,7 +175,8 @@ Ensure you replace the placeholder values with your actual configuration details
 > For any change done to the config.json file, you need to force a connector reload for the configuration to be applied. This is because changes should be repercuted inside of the connector's database as well.
 >
 >```bash
->curl -X POST http://your-connector-url/private/configuration/reload
+>curl -X POST http://your-connector-url/private/configuration/reload \
+    -H "Authorization: Bearer your-jwt-token"
 >```
 
 ### Why do I need to specify my API credentials to the connector ?

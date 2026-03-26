@@ -44,6 +44,7 @@ Integrating the user registration process through API allows to streamline the p
 ```bash
 curl -X POST http://<connector-url>/private/users \
 -H "Content-Type: application/json" \
+-H "Authorization: Bearer your-jwt-token"
 -d '{
     "email": "<string>",
     "internalID": "<string>"
@@ -61,6 +62,7 @@ The connector is able to provide you with a csv template file to help you config
 ```bash
 curl -X POST http://<connector-url>/private/users/template \
     -H "Content-Type: application/json"
+    -H "Authorization: Bearer your-jwt-token"
 ```
 
 More information on the OpenAPI spec available at /docs after launching the connector
@@ -72,6 +74,7 @@ After configuring the CSV file, feed the file to the connector to let it manage 
 ```bash
 curl -X POST http://<connector-url>/private/users/import \
     -H "Content-Type: multipart/form-data" \
+    -H "Authorization: Bearer your-jwt-token"
     -F "file=@/path/to/your.csv"
 ```
 

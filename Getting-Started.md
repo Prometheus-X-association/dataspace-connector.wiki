@@ -176,7 +176,7 @@ Ensure you replace the placeholder values with your actual configuration details
 >
 >```bash
 >curl -X POST http://your-connector-url/private/configuration/reload \
-    -H "Authorization: Bearer your-jwt-token"
+>    -H "Authorization: Bearer your-jwt-token"
 >```
 
 ### Why do I need to specify my API credentials to the connector ?

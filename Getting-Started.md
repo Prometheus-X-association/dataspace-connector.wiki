@@ -130,7 +130,7 @@ As stated above, one of the ways to edit the configuration and manually edit the
 
 The Admin API of the data space connector enables for updating configuration values through authenticated PUT requests. This can be useful for any integration & automation of the connector's configuration.
 
-First, you need to connect to your connector:
+First, you need to login:
 
 ```bash
 curl -X PUT http://your-connector-url/login \

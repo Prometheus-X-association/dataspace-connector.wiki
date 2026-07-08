@@ -66,7 +66,7 @@ JWT_REFRESH_TOKEN_EXPIRATION=
 
 The config.ENV.json file is used to configure the data space connector's settings. It is a JSON file that contains key-value pairs, where each key is a configuration option and each value is the value assigned to that option.
 
-To enable editing of the config.json file, start by copying the [config.sample.json](../src/config.sample.json) to a config.ENV.json file. The configuration file requires a suffix based on the command used to launch the connector. The suffix `ENV` must match the command used in package.json.
+To enable editing of the config.json file, start by copying the [config.sample.json](https://github.com/Prometheus-X-association/dataspace-connector/blob/main/src/config.sample.json) to a config.ENV.json file. The configuration file requires a suffix based on the command used to launch the connector. The suffix `ENV` must match the command used in package.json.
 
 ##### Steps to Create the File
 

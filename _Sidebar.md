@@ -16,6 +16,7 @@ In order to grasp the full scope of the PDC, we recommend you visit the pages in
     - [Service Chain Adapter](./Service-Chains#service-chain-adapter)
 - [Swagger](./Swagger)
 - [Sandbox Testing](./Sandbox)
+- [Control Plane and Data Plane Separation](./Control-Plane-and-Data-Plane-Separation)
 
 ---
 Experimental features
